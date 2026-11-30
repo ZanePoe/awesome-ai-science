@@ -1,0 +1,75 @@
+{
+  "profile": "alpha-strategy-capital",
+  "project": "AISCI (awesome-ai-science)",
+  "plane_work_item": "bb6736aa-591d-4374-86f3-d3ad1b75dd24 (AISCI-1)",
+  "reviewed": true,
+  "summary": "AISCI 首批目录：22 条收录（8 分类，Safety 首批空缺）+ 1 交叉引用（RD-Agent→QUANTAW 主分类）+ 3 待核验。双通道（研究分析员+独立核验员）+ 负责人三检交叉核验，全部 URL 实测；非 stars 字段跨通道逐字节一致，stars 跨通道差异为抓取间隔自然漂移。软重复 1 组按核验裁定合并（K-Dense 仓库为主条目，arXiv:2609.00065 为 companion paper）。无条目触发 2 年时间线 [Archived]；microsoft/autogen 因 API archived=true 标注。",
+  "reviewed_note": "负责人整合核验（2026-11-27），双通道文件计数与工具统计见 worker 文件；窗口2（2026-11-30）补采完成，3 条待核验全部剔除关闭、pending 清零，见 window2_20261130 节",
+  "entries": [
+    {"url": "https://github.com/synthetic-sciences/openscience", "http_status": 200, "stars": 4443, "language": "TypeScript", "license": "Apache-2.0", "last_push": "2026-11-27", "category": "端到端科研代理（AI R&D）", "verified_at": "2026-11-27T14:12+08:00", "channels": ["curator", "worker2"], "note": "用户指定基线锚点"},
+    {"url": "https://github.com/SakanaAI/AI-Scientist", "http_status": 200, "stars": 15053, "language": "Jupyter Notebook", "license": "NOASSERTION", "last_push": "2025-12-19", "category": "端到端科研代理（AI R&D）", "verified_at": "2026-11-27T14:12+08:00", "channels": ["curator", "worker2"]},
+    {"url": "https://github.com/SakanaAI/AI-Scientist-v2", "http_status": 200, "stars": 7562, "language": "Python", "license": "NOASSERTION", "last_push": "2025-12-19", "category": "端到端科研代理（AI R&D）", "verified_at": "2026-11-27T14:12+08:00", "channels": ["curator", "worker2"]},
+    {"url": "https://github.com/Kaimen-Inc/Co-Scientist", "http_status": 200, "stars": 293, "language": "Python", "license": "Apache-2.0", "last_push": "2026-08-03", "category": "端到端科研代理（AI R&D）", "verified_at": "2026-11-29T18:10:00+0800", "channels": ["worker1_search", "curator"], "note": "DeepMind Co-Scientist 开源重实现；单通道候选负责人三检逐字节一致；15:5x 占位符于 2026-11-29 复盘槽修复——原抓取时刻据委派日志 deleg_7e62e6c9 恢复为 2026-11-27T15:27:19+0800，本次负责人 API 复测一致（293★/Apache-2.0）后登记"},
+    {"url": "https://github.com/anomalyco/opencode", "http_status": 200, "stars": 229482, "language": "TypeScript", "license": "MIT", "last_push": "2026-11-27", "category": "执行框架与 Harness", "verified_at": "2026-11-27T15:27+08:00", "channels": ["worker1_get"], "note": "单通道（W1 精确 GET 原始存档），openscience README 上游致谢来源"},
+    {"url": "https://github.com/OpenHands/OpenHands", "http_status": 200, "stars": 94436, "language": "TypeScript", "license": "MIT", "last_push": "2026-11-27", "category": "执行框架与 Harness", "verified_at": "2026-11-27T15:27+08:00", "channels": ["worker1_get"], "note": "单通道（W1 精确 GET 原始存档）"},
+    {"url": "https://github.com/Significant-Gravitas/AutoGPT", "http_status": 200, "stars": 188205, "language": "Python", "license": "NOASSERTION", "last_push": "2026-11-27", "category": "执行框架与 Harness", "verified_at": "2026-11-27T15:18+08:00", "channels": ["worker1_search"]},
+    {"url": "https://github.com/microsoft/autogen", "http_status": 200, "stars": 61969, "language": "Python", "license": "CC-BY-4.0", "last_push": "2026-11-12", "category": "多智能体框架与编排", "verified_at": "2026-11-27T15:18+08:00", "channels": ["worker1_search"], "note": "API archived=true，标注 [Archived]"},
+    {"url": "https://github.com/FoundationAgents/MetaGPT", "http_status": 200, "stars": 71494, "language": "Python", "license": "MIT", "last_push": "2026-01-21", "category": "多智能体框架与编排", "verified_at": "2026-11-27T15:18+08:00", "channels": ["worker1_search"]},
+    {"url": "https://github.com/OpenBMB/ChatDev", "http_status": 200, "stars": 34891, "language": "Python", "license": "Apache-2.0", "last_push": "2026-11-06", "category": "多智能体框架与编排", "verified_at": "2026-11-27T15:18+08:00", "channels": ["worker1_search"]},
+    {"url": "https://github.com/K-Dense-AI/scientific-agent-skills", "http_status": 200, "stars": 58620, "language": "Python", "license": "MIT", "last_push": "2026-11-23", "category": "技能库与流程性知识", "verified_at": "2026-11-27T14:54+08:00", "channels": ["worker1", "worker2"], "note": "companion paper arXiv:2609.00065 双通道核验一致；stars 通道差 58620/58615=抓取间隔漂移，取时间戳新值"},
+    {"url": "https://github.com/K-Dense-AI/claude-scientific-writer", "http_status": 200, "stars": 2613, "language": "Python", "license": "MIT", "last_push": "2026-11-11", "category": "技能库与流程性知识", "verified_at": "2026-11-27T14:54+08:00", "channels": ["worker1", "worker2"]},
+    {"url": "https://github.com/Orchestra-Research/AI-Research-SKILLs", "http_status": 200, "stars": 14854, "language": "TeX", "license": "MIT", "last_push": "2026-10-11", "category": "技能库与流程性知识", "verified_at": "2026-11-27T14:54+08:00", "channels": ["worker1", "worker2"], "note": "主语言实测 TeX（双通道一致）"},
+    {"url": "https://github.com/huggingface/skills", "http_status": 200, "stars": 11411, "language": "Python", "license": "Apache-2.0", "last_push": "2026-11-26", "category": "技能库与流程性知识", "verified_at": "2026-11-27T14:54+08:00", "channels": ["worker1", "worker2"]},
+    {"url": "https://github.com/anthropics/skills", "http_status": 200, "stars": 201167, "language": "Python", "license": "Anthropic-terms (API license=null)", "last_push": "2026-11-16", "category": "技能库与流程性知识", "verified_at": "2026-11-27T14:54+08:00", "channels": ["worker1", "worker2"], "note": "stars 通道差 201167/201161=漂移，取时间戳新值"},
+    {"url": "https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit", "http_status": 200, "stars": 514, "language": "HTML", "license": "NOASSERTION (README 引 CC-BY-4.0/Apache-2.0)", "last_push": "2026-11-21", "category": "技能库与流程性知识", "verified_at": "2026-11-27T14:54+08:00", "channels": ["worker1", "worker2"]},
+    {"url": "https://github.com/microsoft/markitdown", "http_status": 200, "stars": 198650, "language": "Python", "license": "MIT", "last_push": "2026-11-07", "category": "文献、数据与文档工具", "verified_at": "2026-11-27T14:54+08:00", "channels": ["worker1", "worker2"], "note": "stars 通道差 198650/198651=漂移，取时间戳新值"},
+    {"url": "https://github.com/Shoko-official/Claude-Science-System-Prompts", "http_status": 200, "stars": 11, "language": "Python", "license": "Apache-2.0", "last_push": "2026-08-09", "category": "提示词与方法论", "verified_at": "2026-11-27T14:55+08:00", "channels": ["worker1", "worker2"]},
+    {"url": "https://github.com/Future-House/paper-qa", "http_status": 200, "stars": 9678, "language": "Python", "license": "Apache-2.0", "last_push": "2026-11-16", "category": "文献、数据与文档工具", "verified_at": "2026-11-27T14:12+08:00", "channels": ["curator", "worker2"]},
+    {"url": "https://github.com/algorithmicsuperintelligence/openevolve", "http_status": 200, "stars": 7874, "language": "Python", "license": "Apache-2.0", "last_push": "2026-11-27", "category": "进化与自我改进", "verified_at": "2026-11-29T18:10:00+0800", "channels": ["worker1_search", "curator"], "note": "单通道候选负责人三检逐字节一致；15:5x 占位符于 2026-11-29 复盘槽修复——原抓取时刻据委派日志 deleg_7e62e6c9 恢复为 2026-11-27T15:27:19+0800（openevolve2 批次），本次负责人 API 复测一致（7874★/Apache-2.0）后登记"},
+    {"url": "https://github.com/openai/mle-bench", "http_status": 200, "stars": 1805, "language": "Python", "license": "NOASSERTION", "last_push": "2026-04-24", "category": "基准与评测", "verified_at": "2026-11-27T14:46+08:00", "channels": ["curator", "worker2"], "note": "stars 通道差 1804/1805=漂移，取时间戳新值（W2）"},
+    {"url": "https://github.com/Future-House/LAB-Bench", "http_status": 200, "stars": 136, "language": "Python", "license": "CC-BY-SA-4.0", "last_push": "2026-10-13", "category": "基准与评测", "verified_at": "2026-11-29T18:10:00+0800", "channels": ["worker1_search", "curator"], "note": "单通道候选负责人三检逐字节一致；15:5x 占位符于 2026-11-29 复盘槽修复——原抓取批次据委派日志 deleg_7e62e6c9 为 2026-11-27T15:19:59+0800（labbench HTTP 200），本次负责人 API 逐字段复测一致（136★/CC-BY-SA-4.0/Python/push 2026-10-13T21:49:00Z），登记本次实测时刻"},
+    {"url": "https://arxiv.org/abs/2609.00065", "http_status": 200, "stars": null, "language": null, "license": "见论文页", "last_push": "2026-09-02 (arXiv v2 updated)", "category": "技能库与流程性知识 (companion paper)", "verified_at": "2026-11-27T15:03+08:00", "channels": ["worker1_arxiv_api", "worker2_arxiv_api"], "note": "K-Dense 仓库论文，二实体只计一条，不重复计数"}
+  ],
+  "cross_references": [
+    {"url": "https://github.com/microsoft/RD-Agent", "note": "主分类 QUANTAW（2026-11-27 双通道核验，见 reports/awesome-quant-trading-catalog-audit.json）"}
+  ],
+  "pending_verification": [],
+  "window2_20261130": {
+    "plane_work_item": "e20a8733-2400-4752-82a2-f1da96e3e6cf (AISCI-2, state=plan 不变)",
+    "input_snapshot": "reports/aisci-w2-input-snapshot-20261130.json",
+    "channels": {
+      "channelA_research_analyst": "reports/aisci-w2-channelA-evidence.json (raw: reports/aisci-w2-raw/channelA/; 每工具：read_file 1, terminal-curl 5, terminal-jq/统计 4, write_file 1, patch 1, 合计 12; generated_at 2026-11-30T02:19:12+0800)",
+      "channelB_independent_verifier": "reports/aisci-w2-channelB-evidence.json (raw: reports/aisci-w2-raw/channelB/; 每工具：read_file 1, terminal-curl 5, terminal-jq 4, terminal-date 1, write_file 1, 合计 12; generated_at 2026-11-30T02:16:10+08:00)",
+      "curator_third_channel": "reports/aisci-w2-raw/curator/：核心直测 ur-whitelab/chemcrow-public 与通道B落盘逐字节一致(sha256 dada0e214b1665e218a6b3badc11c86c878db3369b25bd83c4308f79ff5adcaa)；ur-whitelab owner 端点与通道A落盘逐字节一致(sha256 54f44c438408579e77f1ad0eab0f50875b0050ae4820475ead9f12c11793a0e8)；实测字段 971★/MIT/Python/push 2024-12-19T17:47:04Z、owner=Organization White Laboratory；实测时刻 2026-11-30T02:22:48+08:00"
+    },
+    "cross_channel_byte_compare": {
+      "C1_core_404_body": "a298fd3d1a255b0eb21a952212460852e05ba9721d3445fb42d7ad054d88f94a 两通道一致",
+      "C2_search": "d0d1096af8fad1ec5add06106329abba4eebd85120b99eba63c2e0082d6a6539 两通道一致",
+      "C3_core_404_body": "a298fd3d1a255b0eb21a952212460852e05ba9721d3445fb42d7ad054d88f94a 两通道一致（GitHub 标准 404 静态响应体，与 C1 同哈希）",
+      "C3_search": "08c082fdf7ca87ba911a2aabb0f0cf2d3e482a6feeaac9713e4578c20b2600b2 两通道一致"
+    },
+    "adjudication": [
+      {"candidate": "gaia-benchmark/GAIA", "ruling": "剔除关闭", "basis": "GitHub 核心 API 直测 404，双通道落盘逐字节一致、负责人第三通道对 C1/C3 共用标准 404 体复核；GitHub 无该仓，无收录实体"},
+      {"candidate": "ChemCrow 官方仓库", "ruling": "剔除关闭（唯一分歧项，按快照预设归属标准裁定）", "basis": "搜索实测 200（total 23，两通道逐字节一致），top 命中 ur-whitelab/chemcrow-public 核心实测 200（971 stars/MIT/Python/push 2024-12-19T17:47:04Z），owner 经工具实测为 White Laboratory 组织(thewhitelab.org)，不满足快照归属标准（论文作者机构 EPFL/Kamakura）；前 10 命中无第二满足归属标准候选。通道A 按标准剔除、通道B 收录意见的事实层与 A 一致但判据不满足标准，裁定剔除；EPFL/Kamakura 原归属无可检索候选，如实上报"},
+      {"candidate": "SCIM 官方仓库 (alan-turing-institute)", "ruling": "剔除关闭", "basis": "直测 alan-turing-institute/SCIM 实测 404；method 指定搜索 q=scim+alan-turing 实测 200、0 命中，无官方归属候选，双通道一致"}
+    ],
+    "counts_after_window": {"entries_total": 22, "new_included": 0, "pending": 0, "closed_this_window": 3},
+    "report": "reports/aisci-w2-adjudication-20261130.md",
+    "gate_unchanged": "公开建仓命名与发布方式待用户确认（卡点 5e073d31c59d 不变）；本窗口整合与裁定属自授权范围，不新增卡点"
+  },
+  "worker_channels": {
+    "worker1_research_analyst": {"deliverables": "数据归档 cache/scratch/aisci27/w1/（20轮触顶未写盘，清单见派工返回摘要）", "tools": {"web_search": 15, "github_api": 12, "github_search_api_requests": 21, "arxiv_api": 2, "terminal_curl_jq": 11, "read_file": 3}, "web_search_degradation": "15 查询仅 1 有效返回，发现改用 GitHub Search API（负责人追认该偏差）"},
+    "worker2_independent_verifier": {"deliverable": "reports/aisci-worker2-independent-review-20261127.json", "coverage": "14/14", "tools": {"read_file": 5, "write_file": 2, "terminal": 4, "patch": 1}},
+    "curator_third_check": "3 个单通道候选（Kaimen/LAB-Bench/openevolve）独立 GET 逐字节一致"
+  },
+  "counts": {"entries_total": 22, "cross_refs": 1, "pending": 0, "window2_closed": 3, "archived_flagged": 1, "soft_duplicate_merged": 1, "fabrication_findings": 0},
+  "generated_at": "2026-11-30T02:45:02+08:00",
+  "evidence": [
+    "internal-workspace",
+    "internal-workspace",
+    "internal-workspace",
+    "internal-workspace",
+    "cache/scratch/aisci27/ (含 w1/ 归档 47 文件)",
+    "cache/scratch/worker2-aisci/ (29 文件)"
+  ]
+}
