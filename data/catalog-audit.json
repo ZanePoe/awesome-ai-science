@@ -334,6 +334,38 @@
         "worker2_arxiv_api"
       ],
       "note": "K-Dense 仓库论文，二实体只计一条，不重复计数"
+    },
+    {
+      "url": "https://github.com/O0000-code/meta-analysis-skill",
+      "http_status": 200,
+      "stars": 15,
+      "language": "HTML",
+      "license": "NOASSERTION (实测仓内双许可: LICENSE + LICENSES/PolyForm-Noncommercial-1.0.0.txt + LICENSES/CC-BY-NC-SA-4.0.txt, 均非商用)",
+      "last_push": "2026-07-07",
+      "category": "技能库与流程性知识",
+      "verified_at": "2026-12-07T20:04:01+08:00",
+      "channels": [
+        "curator_core_api",
+        "curator_tree_api",
+        "secretary_dispatch_reference"
+      ],
+      "note": "用户 2026-12-07 指定（DSP-20261207-005）。目录树 recursive 实测: SKILL.md 恰 5 个（academic-ref-check/manuscript-typeset/meta-analysis/review-methodology-foundations/systematic-review）、.R 脚本恰 18 个、LICENSE 系文件 4 个、truncated=false；description 实测含 seven human sign-off gates 与 R 红灯计算，帖内 14★ 属抓取漂移（本批实测 15★）；非商用许可：合集收录无碍（元数据 CC0），日后以其产出可商用成果需先确认授权"
+    },
+    {
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "http_status": 200,
+      "stars": 1128,
+      "language": "Lean",
+      "license": "Apache-2.0",
+      "last_push": "2026-12-05",
+      "category": "文献、数据与文档工具",
+      "verified_at": "2026-12-07T20:04:01+08:00",
+      "channels": [
+        "curator_core_api",
+        "curator_tree_api",
+        "secretary_dispatch_reference"
+      ],
+      "note": "用户 2026-12-07 指定（DSP-20261207-006）。核心 API 实测 1128★/133 forks/26 open issues/created 2026-12-04T17:14:54Z（发布 3 天，与秘书通道 1109★ 差 19 为快速成长漂移，取本时刻值）；根树 16 节点含 PaperLib/、PaperLib.lean、AGENTS.md、.agents、formalization.yaml 且无 .gitmodules → 年代子仓非 submodule；年代子仓采样 3 个（pre1500 2★/2023 46★/2026 31★，均 Apache-2.0，push 2026-12-06）属实；agent 工作流仅在 AGENTS.md/.agents 规范而非可调用工具链，README 未给论文总数，条目定位据此收敛"
     }
   ],
   "cross_references": [
@@ -409,15 +441,16 @@
     "curator_third_check": "3 个单通道候选（Kaimen/LAB-Bench/openevolve）独立 GET 逐字节一致"
   },
   "counts": {
-    "entries_total": 22,
+    "entries_total": 24,
     "cross_refs": 1,
     "pending": 0,
     "window2_closed": 3,
     "archived_flagged": 1,
     "soft_duplicate_merged": 1,
-    "fabrication_findings": 0
+    "fabrication_findings": 0,
+    "user_designated_20261207": 2
   },
-  "generated_at": "2026-11-30T02:45:02+08:00",
+  "generated_at": "2026-12-08T02:07:50+08:00",
   "evidence": [
     "internal-workspace",
     "internal-workspace",
@@ -960,5 +993,25 @@
       },
       "verdict": "6/6 语义一致；死链 0 结论独立复核通过"
     }
+  },
+  "user_designated_20261207": {
+    "dispatch_ids": [
+      "DSP-20261207-005",
+      "DSP-20261207-006"
+    ],
+    "source": "用户 2026-12-07 经秘书处转发 X 帖子直接指定两条候选，各自独立核验，未合并",
+    "plane_work_item": "e20a8733-2400-4752-82a2-f1da96e3e6cf (AISCI-2, state=plan 不变)",
+    "channels": {
+      "channelA_core_api": "api.github.com/repos/... 核心直测 200x2（原始响应存档 reports/aisci-dsp20261207-raw/，实测时刻 2026-12-07T20:04:01+08:00）",
+      "channelB_tree_api": "git/trees 端点独立实测：meta-analysis-skill recursive=true（5x SKILL.md / 18x .R / 4x LICENSE 系 / truncated=false）；formal-papers 根树 16 节点且无 .gitmodules；年代子仓核心 API 采样 3/42 均 Apache-2.0（实测时刻 2026-12-07T20:04:52+08:00）",
+      "channelC_secretary": "秘书处 2026-12-07T18:5x/19:1x+08:00 独立实测（派单正文），与本方 A/B 通道事实层一致；stars 差异（14→15、1109→1128）均为抓取间隔漂移",
+      "failed_channels_recorded": "github.com HTML 直抓 45sx2 timeout、r.jina.ai 拒连、search org:google-deepmind 查询 403（本机出口 IP 已知坑，2026-11-28 有记录）；『主仓+42 子仓=43』总数采信秘书 org 搜索实测与本方 3 子仓采样，本方 org 计数通道未独立复现，如实登记"
+    },
+    "counts_after": {
+      "entries_total": 24,
+      "new_included": 2,
+      "pending": 0
+    },
+    "gate": "用户直接指定条目且发布闸门此前已由用户确认关闭（当前 open blocker=0），推送走既有发布通道属自授权；无新增卡点"
   }
 }
