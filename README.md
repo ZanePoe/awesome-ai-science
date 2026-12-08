@@ -4,6 +4,7 @@
 > stars/license/语言/推送日期逐字转录自 GitHub/arXiv REST API 实测响应（双通道独立核验 + 负责人三检，时间戳见 companion audit `data/catalog-audit.json`）；一句话定位以 API description 实测原文为准。[Archived] = API archived=true 或最近 push 早于 2024-11-27（超过 2 年）。
 > 本清单条目元数据采用 CC0-1.0 发布，各收录仓库遵循其自身开源协议。
 
+🌐 **简体中文** · [English](locales/en/README.md) · [Español](locales/es/README.md) · [Français](locales/fr/README.md) · [हिन्दी](locales/hi/README.md)
 ## Contents
 
 - [端到端科研代理（AI R&D）](#端到端科研代理ai-rd)
