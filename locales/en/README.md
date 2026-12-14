@@ -1,8 +1,7 @@
 # Awesome AI Science [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> Open-source resource collection for AI-automated scientific research (v1, 2026-11-30 window-2 clearance consolidated edition). Baseline reference: the classification style of synthetic-sciences/openscience and lobehub/awesome-rsi (the Safety category was temporarily cut because the first batch had no reliable candidates).
-> stars/license/language/push dates are transcribed verbatim from live GitHub/arXiv REST API responses (dual-channel independent verification + owner triple check, timestamps in the companion audit `data/catalog-audit.json`); each one-line positioning statement follows the actual original text of the API description. [Archived] = API archived=true or latest push earlier than 2024-11-27 (more than 2 years).
-> The entry metadata of this list is published under CC0-1.0; each included repository follows its own open-source license.
+> An awesome list of open-source resources for AI-driven automated scientific research: end-to-end research agents, execution frameworks and harnesses, multi-agent frameworks and orchestration, skill libraries, literature/data and document tools, evolution and self-improvement, benchmarks and evaluation, prompts and methodology, and cross-references.
+> [Archived] = API archived=true or long-term unmaintained. Entry metadata is released under CC0-1.0; each included repository follows its own open-source license.
 
 🌐 [简体中文](../../README.md) · **English** · [Español](../es/README.md) · [Français](../fr/README.md) · [हिन्दी](../hi/README.md)
 ## Contents
@@ -15,7 +14,6 @@
 - [Evolution and Self-Improvement](#evolution-and-self-improvement)
 - [Benchmarks and Evaluation](#benchmarks-and-evaluation)
 - [Prompts and Methodology](#prompts-and-methodology)
-- [Adjudicated Closed Candidates (Window 2, 2026-11-30)](#adjudicated-closed-candidates-window-2-2026-11-30)
 
 ## End-to-End Research Agents (AI R&D)
 
@@ -68,19 +66,3 @@
 ## Cross-References
 
 - [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) — Primary listing in the stocks & quantitative trading collection ([ZanePoe/awesome-quant-trading](https://github.com/ZanePoe/awesome-quant-trading)); cross-referenced here only, not listed twice.
-
-## Adjudicated Closed Candidates (Window 2, 2026-11-30)
-
-The following candidates were search hits on the day but did not complete official-attribution verification; all were re-checked and removed/closed in window 2 on 2026-11-30 and are not counted among the included entries (details in the `window2_20261130` section of `data/catalog-audit.json`):
-
-- gaia-benchmark/GAIA — general-purpose AI assistant benchmark → **removed and closed**: GitHub core API direct test 404 (dual channels byte-for-byte identical + owner's third channel); the repository does not exist on GitHub.
-- ChemCrow official repository → **removed and closed** (the single divergent item, adjudicated under the snapshot's preset attribution standard): the top hit ur-whitelab/chemcrow-public is a third-party laboratory repository (971★/MIT/Python/push 2024-12-19, owner measured live as the White Laboratory organization), failing the paper-institution attribution standard; none of the top 10 hits meets the standard.
-- SCIM official repository (alan-turing-institute) → **removed and closed**: direct test 404, search 0 hits, no official-attribution candidate (dual channels consistent).
-
-## Maintenance Notes
-
-- As of window 2: **22 included + 1 cross-reference + 0 pending verification** in total (the original 3 pending-verification items were removed and closed on 2026-11-30); no entry triggers the "push earlier than 2 years" [Archived] timeline rule — only microsoft/autogen is marked, for API archived=true.
-- 2026-12-04 first patrol: GitHub core API direct tests 23/23 all 200 (including the RD-Agent cross-referenced repository), 0 dead links, API archived=true only for microsoft/autogen (existing annotation kept); README star/push dates mechanically refreshed from live measurements on 19 lines, 3 lines zero drift — details and per-repository response sha256 in the `patrol_20261204` section of `data/catalog-audit.json`.
-- 2026-12-07 two entries added by direct user designation (O0000-code/meta-analysis-skill, google-deepmind/formal-papers), now **24 included + 1 cross-reference + 0 pending verification** in total; both were live-tested via the core API + repository tree dual channels (details in the `user_designated_20261207` section of `data/catalog-audit.json`), no new [Archived].
-- Verification method: research-analyst channel + independent-reviewer channel + owner channel cross-comparison; stars differing by ±1~6 across channels are natural drift from fetch intervals (details in the audit), not transcription errors.
-- The classification skeleton was tailored to the AISCI domain from the lobehub/awesome-rsi reference structure; the Safety category is temporarily vacant because the first batch had no reliable candidates.

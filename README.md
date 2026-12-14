@@ -1,8 +1,7 @@
 # Awesome AI Science [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> AI 自动化科学研究开源资源合集（v1，2026-11-30 窗口2清零整合版）。基线参考：synthetic-sciences/openscience 与 lobehub/awesome-rsi 分类风格（Safety 类因首批无可靠候选暂裁除）。
-> stars/license/语言/推送日期逐字转录自 GitHub/arXiv REST API 实测响应（双通道独立核验 + 负责人三检，时间戳见 companion audit `data/catalog-audit.json`）；一句话定位以 API description 实测原文为准。[Archived] = API archived=true 或最近 push 早于 2024-11-27（超过 2 年）。
-> 本清单条目元数据采用 CC0-1.0 发布，各收录仓库遵循其自身开源协议。
+> AI 自动化科学研究开源资源合集：端到端科研代理、执行框架与 Harness、多智能体框架与编排、技能库、文献/数据与文档工具、进化与自我改进、基准与评测、提示词与方法论及交叉引用。
+> [Archived] = API archived=true 或长期无更新。本清单条目元数据采用 CC0-1.0 发布，各收录仓库遵循其自身开源协议。
 
 🌐 **简体中文** · [English](locales/en/README.md) · [Español](locales/es/README.md) · [Français](locales/fr/README.md) · [हिन्दी](locales/hi/README.md)
 ## Contents
@@ -15,7 +14,6 @@
 - [进化与自我改进](#进化与自我改进)
 - [基准与评测](#基准与评测)
 - [提示词与方法论](#提示词与方法论)
-- [已裁决关闭的候选](#已裁决关闭的候选窗口22026-11-30)
 
 ## 端到端科研代理（AI R&D）
 
@@ -38,7 +36,7 @@
 
 ## 技能库与流程性知识
 
-- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — 面向科研代理的技能库（自称 177 个已验证技能 + 100+ 科学数据库），配套论文 arXiv:[2609.00065](https://arxiv.org/abs/2609.00065)（companion paper，双通道核验一致，二实体只计一条） — ⭐ 59447 · `Python` · `MIT` · push 2026-11-30
+- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — 面向科研代理的技能库（自称 177 个已验证技能 + 100+ 科学数据库），配套论文 arXiv:[2609.00065](https://arxiv.org/abs/2609.00065)（companion paper，二实体只计一条） — ⭐ 59447 · `Python` · `MIT` · push 2026-11-30
 - [K-Dense-AI/claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) — 通用科学写作工具 — ⭐ 2621 · `Python` · `MIT` · push 2026-11-11
 - [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) — 面向任意 AI 模型的 AI 科研技能库（主语言实测 TeX） — ⭐ 14994 · `TeX` · `MIT` · push 2026-10-11
 - [huggingface/skills](https://github.com/huggingface/skills) — 把 Hugging Face 生态能力交给代理的技能库 — ⭐ 11469 · `Python` · `Apache-2.0` · push 2026-12-02
@@ -68,19 +66,3 @@
 ## 交叉引用
 
 - [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) — 主分类收录于股票与量化交易合集（[ZanePoe/awesome-quant-trading](https://github.com/ZanePoe/awesome-quant-trading)），此处仅交叉引用不重复收录。
-
-## 已裁决关闭的候选（窗口2，2026-11-30）
-
-以下候选当日搜索命中但未完成官方归属核验，已于 2026-11-30 窗口 2 全部复核并剔除关闭，不计入收录条目（详见 `data/catalog-audit.json` 的 `window2_20261130` 节）：
-
-- gaia-benchmark/GAIA — 通用 AI 助理基准 → **剔除关闭**：GitHub 核心 API 直测 404（双通道逐字节一致＋负责人第三通道），GitHub 无该仓。
-- ChemCrow 官方仓库 → **剔除关闭**（唯一分歧项，按快照预设归属标准裁定）：top 命中 ur-whitelab/chemcrow-public 为第三方实验室仓（971★/MIT/Python/push 2024-12-19，owner 实测 White Laboratory 组织），不满足论文机构归属标准，前 10 命中无满足标准候选。
-- SCIM 官方仓库（alan-turing-institute） → **剔除关闭**：直测 404、搜索 0 命中，无官方归属候选（双通道一致）。
-
-## 维护说明
-
-- 截至窗口 2：共 **22 条收录 + 1 交叉引用 + 0 待核验**（原 3 条待核验已于 2026-11-30 剔除关闭）；无条目触发「push 早于 2 年」的 [Archived] 时间线判定，仅 microsoft/autogen 因 API archived=true 标注。
-- 2026-12-04 首巡检：GitHub 核心 API 直测 23/23 全部 200（含 RD-Agent 交叉引用仓），死链 0、API archived=true 仅 microsoft/autogen（维持既有标注）；README 星标/推送日期按实测机械刷新 19 行、3 行零漂移，明细与逐仓响应 sha256 见 `data/catalog-audit.json` 的 `patrol_20261204` 节。
-- 2026-12-07 用户直接指定新增 2 条（O0000-code/meta-analysis-skill、google-deepmind/formal-papers），现共 **24 条收录 + 1 交叉引用 + 0 待核验**；两条均经核心 API + 目录树双通道实测（详见 `data/catalog-audit.json` 的 `user_designated_20261207` 节），无新增 [Archived]。
-- 核验方法：研究分析员通道 + 独立审查员通道 + 负责人通道交叉比对；stars 跨通道 ±1~6 为抓取间隔自然漂移（明细见 audit），非转录错误。
-- 分类骨架按 AISCI 领域裁剪自 lobehub/awesome-rsi 参考结构，Safety 类首批无可靠候选暂空缺。

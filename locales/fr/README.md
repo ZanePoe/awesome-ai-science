@@ -1,8 +1,7 @@
 # Awesome AI Science [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> Recueil de ressources open source sur la recherche scientifique automatisée par IA (v1, version d'intégration « remise à zéro » de la fenêtre 2, 2026-11-30). Référence de base : synthetic-sciences/openscience et le style de catégorisation de lobehub/awesome-rsi (la catégorie Safety a été retirée provisoirement faute de candidats fiables dans le premier lot).
-> Les champs stars/licence/langage/dates de push sont transcrits mot pour mot depuis les réponses réellement mesurées de l'API REST GitHub/arXiv (double canal de vérification indépendant + troisième contrôle du responsable, horodatages dans l'audit compagnon `data/catalog-audit.json`) ; la position en une phrase suit le texte original mesuré du champ description de l'API. [Archived] = API archived=true ou dernier push antérieur au 2024-11-27 (plus de 2 ans).
-> Les métadonnées des entrées de cette liste sont publiées sous CC0-1.0 ; chaque dépôt inclus suit sa propre licence open source.
+> Collection de ressources open source pour la recherche scientifique automatisée par l'IA : agents de recherche de bout en bout, frameworks d'exécution et harness, frameworks multi-agents et orchestration, bibliothèques de compétences, outils de littérature/données et de documents, évolution et auto-amélioration, benchmarks et évaluation, prompts et méthodologie, et références croisées.
+> [Archived] = archived=true via l'API ou sans maintenance depuis longtemps. Les métadonnées des entrées sont publiées sous CC0-1.0 ; chaque dépôt inclus suit sa propre licence open source.
 
 🌐 [简体中文](../../README.md) · [English](../en/README.md) · [Español](../es/README.md) · **Français** · [हिन्दी](../hi/README.md)
 
@@ -16,7 +15,6 @@
 - [Évolution et auto-amélioration](#évolution-et-auto-amélioration)
 - [Benchmarks et évaluation](#benchmarks-et-évaluation)
 - [Prompts et méthodologie](#prompts-et-méthodologie)
-- [Candidats fermés après arbitrage (fenêtre 2, 2026-11-30)](#candidats-fermés-après-arbitrage-fenêtre-2-2026-11-30)
 
 ## Agents scientifiques de bout en bout (IA R&D)
 
@@ -69,19 +67,3 @@
 ## Références croisées
 
 - [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) — Classé principalement dans la liste dédiée aux actions et au trading quantitatif ([ZanePoe/awesome-quant-trading](https://github.com/ZanePoe/awesome-quant-trading)), cité ici uniquement en référence croisée, sans doublon d'inclusion.
-
-## Candidats fermés après arbitrage (fenêtre 2, 2026-11-30)
-
-Les candidats ci-dessous ont été touchés par la recherche le jour même mais n'avaient pas terminé la vérification de l'attribution officielle ; ils ont tous été revérifiés et fermés par retrait lors de la fenêtre 2 le 2026-11-30, et ne sont pas comptés comme entrées incluses (voir la section `window2_20261130` de `data/catalog-audit.json`) :
-
-- gaia-benchmark/GAIA — benchmark d'assistants IA généralistes → **fermé par retrait** : test direct de l'API cœur GitHub 404 (double canal identique octet pour octet + troisième canal du responsable), ce dépôt n'existe pas sur GitHub.
-- Dépôt officiel ChemCrow → **fermé par retrait** (seul item divergent, tranché selon le critère d'attribution prédéfini de l'instantané) : le premier résultat ur-whitelab/chemcrow-public est le dépôt d'un laboratoire tiers (971★/MIT/Python/push 2024-12-19, owner mesuré comme appartenant à l'organisation White Laboratory), ne satisfait pas le critère d'attribution institutionnelle de l'article ; aucun candidat conforme parmi les 10 premiers résultats.
-- Dépôt officiel SCIM (alan-turing-institute) → **fermé par retrait** : test direct 404, recherche 0 résultat, aucun candidat d'attribution officielle (double canal concordant).
-
-## Notes de maintenance
-
-- À la fenêtre 2 : **22 entrées incluses + 1 référence croisée + 0 à vérifier** (les 3 candidates à vérifier initiales ont été retirées et fermées le 2026-11-30) ; aucune entrée ne déclenche le jugement temporel [Archived] « push antérieur à 2 ans », seul microsoft/autogen est annoté car API archived=true.
-- Première patrouille 2026-12-04 : API cœur GitHub testée en direct 23/23 toutes 200 (y compris le dépôt de référence croisée RD-Agent), 0 lien mort, API archived=true uniquement pour microsoft/autogen (annotation existante maintenue) ; étoiles/dates de push du README rafraîchies mécaniquement d'après les mesures sur 19 lignes, 3 lignes sans aucune dérive ; détails et sha256 des réponses par dépôt dans la section `patrol_20261204` de `data/catalog-audit.json`.
-- 2026-12-07 ajout de 2 entrées sur désignation directe de l'utilisateur (O0000-code/meta-analysis-skill, google-deepmind/formal-papers), total actuel **24 entrées incluses + 1 référence croisée + 0 à vérifier** ; les deux ont été testées via double canal API cœur + arborescence du dépôt (voir la section `user_designated_20261207` de `data/catalog-audit.json`), aucun nouveau [Archived].
-- Méthode de vérification : canal analyste de recherche + canal examinateur indépendant + canal du responsable, recoupés en croisé ; les écarts de stars ±1~6 entre canaux sont des dérives naturelles liées à l'intervalle de collecte (détails dans l'audit), et non des erreurs de transcription.
-- L'ossature de catégorisation est adaptée de la structure de référence lobehub/awesome-rsi en la taillant pour le domaine AISCI ; la catégorie Safety reste provisoirement vacante, faute de candidats fiables dans le premier lot.
