@@ -17,51 +17,51 @@
 
 ## 端到端科研代理（AI R&D）
 
-- [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience) — 面向科学研究的开源 AI 工作台（本项目基线参考、用户便签锚点），读文献、写代码、跑实验、全程可查 — ⭐ 4468 · `TypeScript` · `Apache-2.0` · push 2026-12-03
-- [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) — 全自动开放式科学发现代理「The AI Scientist」 — ⭐ 15072 · `Jupyter Notebook` · `NOASSERTION` · push 2025-12-19
-- [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) — 通过代理树搜索实现工作坊级自动科学发现的 v2 — ⭐ 7581 · `Python` · `NOASSERTION` · push 2025-12-19
-- [Kaimen-Inc/Co-Scientist](https://github.com/Kaimen-Inc/Co-Scientist) — Google DeepMind Co-Scientist 的开源重实现 — ⭐ 297 · `Python` · `Apache-2.0` · push 2026-12-01
+- [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience) — 面向科学研究的开源 AI 工作台（本项目基线参考、用户便签锚点），读文献、写代码、跑实验、全程可查 — ⭐ 4508 · `TypeScript` · `Apache-2.0` · push 2026-12-23
+- [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) — 全自动开放式科学发现代理「The AI Scientist」 — ⭐ 15174 · `Jupyter Notebook` · `NOASSERTION` · push 2026-12-09
+- [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) — 通过代理树搜索实现工作坊级自动科学发现的 v2 — ⭐ 7660 · `Python` · `NOASSERTION` · push 2026-12-09
+- [Kaimen-Inc/Co-Scientist](https://github.com/Kaimen-Inc/Co-Scientist) — Google DeepMind Co-Scientist 的开源重实现 — ⭐ 302 · `Python` · `Apache-2.0` · push 2026-12-01
 
 ## 执行框架与 Harness
 
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) — 开源编码代理（openscience README 声明的上游精神源头） — ⭐ 230845 · `TypeScript` · `MIT` · push 2026-12-03
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) — AI 驱动软件开发代理平台 — ⭐ 94823 · `TypeScript` · `MIT` · push 2026-12-03
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — 让所有人可用可构建的 AI 代理愿景项目 — ⭐ 188266 · `Python` · `NOASSERTION` · push 2026-12-03
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) — 开源编码代理（openscience README 声明的上游精神源头） — ⭐ 235498 · `TypeScript` · `MIT` · push 2026-12-23
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) — AI 驱动软件开发代理平台 — ⭐ 96177 · `TypeScript` · `MIT` · push 2026-12-23
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — 让所有人可用可构建的 AI 代理愿景项目 — ⭐ 188683 · `Python` · `NOASSERTION` · push 2026-12-23
 
 ## 多智能体框架与编排
 
-- [microsoft/autogen](https://github.com/microsoft/autogen) — agentic AI 编程框架 — ⭐ 61969 · `Python` · `CC-BY-4.0` · push 2026-11-12 **[Archived]**（API archived=true）
-- [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) — 多智能体框架「First AI Software Company」 — ⭐ 71567 · `Python` · `MIT` · push 2026-01-21
-- [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev) — ChatDev 2.0：LLM 多智能体协作驱动软件开发 — ⭐ 34921 · `Python` · `Apache-2.0` · push 2026-11-06
+- [microsoft/autogen](https://github.com/microsoft/autogen) — agentic AI 编程框架 — ⭐ 62042 · `Python` · `CC-BY-4.0` · push 2026-11-12 **[Archived]**（API archived=true）
+- [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) — 多智能体框架「First AI Software Company」 — ⭐ 71848 · `Python` · `MIT` · push 2026-01-21
+- [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev) — ChatDev 2.0：LLM 多智能体协作驱动软件开发 — ⭐ 35005 · `Python` · `Apache-2.0` · push 2026-11-06
 
 ## 技能库与流程性知识
 
-- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — 面向科研代理的技能库（自称 177 个已验证技能 + 100+ 科学数据库），配套论文 arXiv:[2609.00065](https://arxiv.org/abs/2609.00065)（companion paper，二实体只计一条） — ⭐ 59447 · `Python` · `MIT` · push 2026-11-30
-- [K-Dense-AI/claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) — 通用科学写作工具 — ⭐ 2621 · `Python` · `MIT` · push 2026-11-11
-- [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) — 面向任意 AI 模型的 AI 科研技能库（主语言实测 TeX） — ⭐ 14994 · `TeX` · `MIT` · push 2026-10-11
-- [huggingface/skills](https://github.com/huggingface/skills) — 把 Hugging Face 生态能力交给代理的技能库 — ⭐ 11469 · `Python` · `Apache-2.0` · push 2026-12-02
-- [anthropics/skills](https://github.com/anthropics/skills) — Agent Skills 官方公共仓库 — ⭐ 203965 · `Python` · `Anthropic-terms`（API 实测 license 为 null） · push 2026-12-03
-- [NVIDIA-BioNeMo/bionemo-agent-toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) — 用 BioNeMo 技能把代理变成生命科学专家（CC-BY-4.0 技能 / Apache-2.0 代码，API 实测 NOASSERTION） — ⭐ 517 · `HTML` · `CC-BY-4.0/Apache-2.0` · push 2026-12-03
-- [O0000-code/meta-analysis-skill](https://github.com/O0000-code/meta-analysis-skill) — 出版级系统综述与 Meta 分析科研流程技能包，可被任意 SKILL.md 代理（Claude Code / Codex 等）调用；仓内实测 5 个 SKILL.md + 18 个 R 脚本（metafor/psychmeta/metaSEM 等红灯计算），人签核闸门与 PRISMA 2020/GRADE/AMSTAR 2 方法论 — ⭐ 15 · `HTML` · `NOASSERTION`（仓内实测双许可：代码 PolyForm Noncommercial 1.0.0 + 文档 CC BY-NC-SA 4.0，**均非商用**） · push 2026-07-07
+- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — 面向科研代理的技能库（自称 177 个已验证技能 + 100+ 科学数据库），配套论文 arXiv:[2609.00065](https://arxiv.org/abs/2609.00065)（companion paper，二实体只计一条） — ⭐ 61477 · `Python` · `MIT` · push 2026-12-21
+- [K-Dense-AI/claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) — 通用科学写作工具 — ⭐ 2673 · `Python` · `MIT` · push 2026-11-11
+- [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) — 面向任意 AI 模型的 AI 科研技能库（主语言实测 TeX） — ⭐ 15397 · `TeX` · `MIT` · push 2026-10-11
+- [huggingface/skills](https://github.com/huggingface/skills) — 把 Hugging Face 生态能力交给代理的技能库 — ⭐ 11555 · `Python` · `Apache-2.0` · push 2026-12-17
+- [anthropics/skills](https://github.com/anthropics/skills) — Agent Skills 官方公共仓库 — ⭐ 211127 · `Python` · `Anthropic-terms`（API 实测 license 为 null） · push 2026-12-22
+- [NVIDIA-BioNeMo/bionemo-agent-toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) — 用 BioNeMo 技能把代理变成生命科学专家（CC-BY-4.0 技能 / Apache-2.0 代码，API 实测 NOASSERTION） — ⭐ 549 · `HTML` · `CC-BY-4.0/Apache-2.0` · push 2026-12-23
+- [O0000-code/meta-analysis-skill](https://github.com/O0000-code/meta-analysis-skill) — 出版级系统综述与 Meta 分析科研流程技能包，可被任意 SKILL.md 代理（Claude Code / Codex 等）调用；仓内实测 5 个 SKILL.md + 18 个 R 脚本（metafor/psychmeta/metaSEM 等红灯计算），人签核闸门与 PRISMA 2020/GRADE/AMSTAR 2 方法论 — ⭐ 51 · `HTML` · `NOASSERTION`（仓内实测双许可：代码 PolyForm Noncommercial 1.0.0 + 文档 CC BY-NC-SA 4.0，**均非商用**） · push 2026-07-07
 
 ## 文献、数据与文档工具
 
-- [Future-House/paper-qa](https://github.com/Future-House/paper-qa) — 面向科学文档的高精度引用式 RAG 问答 — ⭐ 9734 · `Python` · `Apache-2.0` · push 2026-11-30
-- [microsoft/markitdown](https://github.com/microsoft/markitdown) — 把文件与 Office 文档转 Markdown 的 Python 工具 — ⭐ 199648 · `Python` · `MIT` · push 2026-12-03
-- [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) — Google DeepMind 开源的 Lean 4 机器可检验数学/CS 论文形式化合集 + PaperLib 公共定理库（证明由 AI 生成并经 Lean kernel 核对，官方 Expect Mistakes 声明定义/命题仍可能误述；42 个年代子仓非 git submodule；agent 工作流规范在 AGENTS.md/.agents 而非可调用工具链） — ⭐ 1128 · `Lean` · `Apache-2.0` · push 2026-12-05
+- [Future-House/paper-qa](https://github.com/Future-House/paper-qa) — 面向科学文档的高精度引用式 RAG 问答 — ⭐ 9816 · `Python` · `Apache-2.0` · push 2026-12-14
+- [microsoft/markitdown](https://github.com/microsoft/markitdown) — 把文件与 Office 文档转 Markdown 的 Python 工具 — ⭐ 203862 · `Python` · `MIT` · push 2026-12-14
+- [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) — Google DeepMind 开源的 Lean 4 机器可检验数学/CS 论文形式化合集 + PaperLib 公共定理库（证明由 AI 生成并经 Lean kernel 核对，官方 Expect Mistakes 声明定义/命题仍可能误述；42 个年代子仓非 git submodule；agent 工作流规范在 AGENTS.md/.agents 而非可调用工具链） — ⭐ 1695 · `Lean` · `Apache-2.0` · push 2026-12-23
 
 ## 进化与自我改进
 
-- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) — AlphaEvolve 的开源实现 — ⭐ 7935 · `Python` · `Apache-2.0` · push 2026-12-03
+- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) — AlphaEvolve 的开源实现 — ⭐ 8098 · `Python` · `Apache-2.0` · push 2026-12-23
 
 ## 基准与评测
 
-- [openai/mle-bench](https://github.com/openai/mle-bench) — 衡量 AI 代理机器学习工程能力的基准 — ⭐ 1810 · `Python` · `NOASSERTION` · push 2026-04-24
-- [Future-House/LAB-Bench](https://github.com/Future-House/LAB-Bench) — 评测生物学基础研究能力的 AI 系统评测集 — ⭐ 136 · `Python` · `CC-BY-SA-4.0` · push 2026-10-13
+- [openai/mle-bench](https://github.com/openai/mle-bench) — 衡量 AI 代理机器学习工程能力的基准 — ⭐ 1829 · `Python` · `NOASSERTION` · push 2026-12-22
+- [Future-House/LAB-Bench](https://github.com/Future-House/LAB-Bench) — 评测生物学基础研究能力的 AI 系统评测集 — ⭐ 138 · `Python` · `CC-BY-SA-4.0` · push 2026-10-13
 
 ## 提示词与方法论
 
-- [Shoko-official/Claude-Science-System-Prompts](https://github.com/Shoko-official/Claude-Science-System-Prompts) — Claude Science 科研工作台的系统提示词、模块片段与技能 — ⭐ 11 · `Python` · `Apache-2.0` · push 2026-08-09
+- [Shoko-official/Claude-Science-System-Prompts](https://github.com/Shoko-official/Claude-Science-System-Prompts) — Claude Science 科研工作台的系统提示词、模块片段与技能 — ⭐ 12 · `Python` · `Apache-2.0` · push 2026-08-09
 
 ## 交叉引用
 
